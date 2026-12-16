@@ -7,41 +7,20 @@ Simple overview of use/purpose.
 An in-depth paragraph about your project and overview of use.
 
 
-Dependencies
+# Dependencies
 
-# Unity
+Unity
 
 ### Installing
 
-* How/where to download your program
-* Any modifications needed to be made to files/folders
+download and unzip file from moodle
+open unity game inside file with unity
 
 ### Executing program
 
-* How to run the program
-* Step-by-step bullets
-```
-code blocks for commands
-```
+Use mouse to navigate inventory.
+click on items to see how you can use them
 
-## Help
-
-Any advise for common problems or issues.
-```
-command to run if program contains helper info
-```
-
-## Version History
-
-* 0.2
-    * Various bug fixes and optimizations
-    * See [commit change]() or See [release history]()
-* 0.1
-    * Initial Release
-
-## License
-
-This project is licensed under the [NAME HERE] License - see the LICENSE.md file for details
 
 ## Acknowledgments
 
