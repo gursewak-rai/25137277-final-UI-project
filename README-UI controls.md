@@ -1,4 +1,4 @@
-# Project Title
+# Final UI project
 
 Simple overview of use/purpose.
 
@@ -6,12 +6,10 @@ Simple overview of use/purpose.
 
 An in-depth paragraph about your project and overview of use.
 
-## Getting Started
 
-### Dependencies
+Dependencies
 
-* Describe any prerequisites, libraries, OS version, etc., needed before installing program.
-* ex. Windows 10
+# Unity
 
 ### Installing
 
@@ -32,13 +30,6 @@ Any advise for common problems or issues.
 ```
 command to run if program contains helper info
 ```
-
-## Authors
-
-Contributors names and contact info
-
-ex. Dominique Pizzie  
-ex. [@DomPizzie](https://twitter.com/dompizzie)
 
 ## Version History
 
