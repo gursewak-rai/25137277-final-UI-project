@@ -24,9 +24,24 @@ click on items to see how you can use them
 
 ## Acknowledgments
 
-Inspiration, code snippets, etc.
-* [awesome-readme](https://github.com/matiassingers/awesome-readme)
-* [PurpleBooth](https://gist.github.com/PurpleBooth/109311bb0361f32d87a2)
-* [dbader](https://github.com/dbader/readme-template)
-* [zenorocha](https://gist.github.com/zenorocha/4526327)
-* [fvcproductions](https://gist.github.com/fvcproductions/1bfc2d4aecb01a834b46)
+Youtube tutorials I used for help:
+* Tutorial for button states: Rehope Games. (2023). Make Your MAIN MENU Quickly! | Unity UI Tutorial For Beginners. [Online]. YouTube. Last Updated: 8 May 2023. Available at: https://www.youtube.com/watch?v=DX7HyN7oJjE
+  
+* Tutorial for adding player controllers onto UI: Night Run Studio. (2023). Let's Make An Inventory System In Unity! (Series Intro). [Online]. YouTube. Last Updated: 30 Jan 2023. Available at: https://www.youtube.com/watch?v=0wKB_rxtqh4&list=PLSR2vNOypvs6eIxvTu-rYjw2Eyw57nZrU 
+
+* Tutorial for adding healthbar to UI: Unity Unlocked. (2025). How To Make A Health Bar In Unity In Under 5 Minutes. [Online]. YouTube. Last Updated: 3 Apr 2025. Available at: https://www.youtube.com/watch?v=zfueE_4IXt8
+
+* Tutorial playlist that helped me make my UI: ErenCode. (2021). PROPER Way to Inventory in Unity with Scriptable Objects! #1 - Getting Started. [Online]. YouTube. Last Updated: 29 Oct 2021. Available at: https://www.youtube.com/watch?v=e9ATQaC-WMY&list=PLn1X2QyVjFVBM7Gr_-pMhVt3-7rlY5hkx
+
+Links to images I found online to use in my UI design:
+* Treat link: u/Chaos-Queen_Mari. (2025). Give me yokai to make Halloween forms for!. [Online]. Reddit. Last Updated: October 5th 2025. Available at: https://www.reddit.com/r/NewYoKaiWatch/comments/1nyd0dk/give_me_yokai_to_make_halloween_forms_for/ 
+
+* Herb link: Flaticon. Natural Herbs free animated icon. [Online]. Flaticon. Available at: https://www.flaticon.com/free-animated-icon/natural-herbs_16441437
+
+* Stick link: Flaticon. Twig free animated icon. [Online]. Flaticon. Available at: https://www.flaticon.com/free-animated-icon/twig_16939729
+
+* Bone link: Flaticon. Bone free animated icon. [Online]. Flaticon. Available at: https://www.flaticon.com/free-animated-icon/bone_11706624
+
+* Potion link: Flaticon. Potion free animated icon. [Online]. Flaticon. Available at: https://www.flaticon.com/free-animated-icon/potion_19028475
+
+* Link to keyboard keys on buttons: GavMakesGames. Game UI Wireframe Kit (Community). [Online]. Figma. Available at: https://www.figma.com/design/hv4HlDhSMQEOgOFq0vjJW1/Game-UI-Wireframe-Kit--Community-?node-id=0-1&p=
