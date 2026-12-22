@@ -1,6 +1,6 @@
 # Final UI project
 
-Simple overview of use/purpose.
+The purpose of this document is to help explain how my UI works and how to use it.
 
 ## Description
 
@@ -9,18 +9,22 @@ An in-depth paragraph about your project and overview of use.
 
 # Dependencies
 
-Unity
+Unity must be installed onto your computer or laptop.
 
 ### Installing
 
-download and unzip file from moodle
-open unity game inside file with unity
+download and unzip file from moodle.
+open unity game inside file with unity.
 
 ### Executing program
 
 Use mouse to navigate inventory.
-click on items to see how you can use them
+click on items to see how you can use them.
 
+### Help
+Any advise for common problems or issues.
+
+command to run if program contains helper info
 
 ## Acknowledgments
 
