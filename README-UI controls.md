@@ -26,9 +26,9 @@ Any advise for common problems or issues.
 
 command to run if program contains helper info
 
-## Acknowledgments
+### Acknowledgments
 
-### Youtube tutorials I used for help:
+Youtube tutorials I used for help:
 * Tutorial for button states: Rehope Games. (2023). Make Your MAIN MENU Quickly! | Unity UI Tutorial For Beginners. [Online]. YouTube. Last Updated: 8 May 2023. Available at: https://www.youtube.com/watch?v=DX7HyN7oJjE
   
 * Tutorial for adding player controllers onto UI: Night Run Studio. (2023). Let's Make An Inventory System In Unity! (Series Intro). [Online]. YouTube. Last Updated: 30 Jan 2023. Available at: https://www.youtube.com/watch?v=0wKB_rxtqh4&list=PLSR2vNOypvs6eIxvTu-rYjw2Eyw57nZrU 
@@ -39,7 +39,9 @@ command to run if program contains helper info
 
 * Website I used to help conenct my UI with my keyboard: plapi. (2020). Control UI button through keyboard?. [Online]. Unity Discussions. Last Updated: Jan 2020. Available at: https://discussions.unity.com/t/control-ui-button-through-keyboard/134530/3
 
-### Links to images I found online to use in my UI design:
+
+
+Links to images I found online to use in my UI design:
 * Treat link: u/Chaos-Queen_Mari. (2025). Give me yokai to make Halloween forms for!. [Online]. Reddit. Last Updated: October 5th 2025. Available at: https://www.reddit.com/r/NewYoKaiWatch/comments/1nyd0dk/give_me_yokai_to_make_halloween_forms_for/ 
 
 * Herb link: Flaticon. Natural Herbs free animated icon. [Online]. Flaticon. Available at: https://www.flaticon.com/free-animated-icon/natural-herbs_16441437
