@@ -28,7 +28,7 @@ command to run if program contains helper info
 
 ### Acknowledgments
 
-Youtube tutorials I used for help:
+tutorials I used for help:
 * Tutorial for button states: Rehope Games. (2023). Make Your MAIN MENU Quickly! | Unity UI Tutorial For Beginners. [Online]. YouTube. Last Updated: 8 May 2023. Available at: https://www.youtube.com/watch?v=DX7HyN7oJjE
   
 * Tutorial for adding player controllers onto UI: Night Run Studio. (2023). Let's Make An Inventory System In Unity! (Series Intro). [Online]. YouTube. Last Updated: 30 Jan 2023. Available at: https://www.youtube.com/watch?v=0wKB_rxtqh4&list=PLSR2vNOypvs6eIxvTu-rYjw2Eyw57nZrU 
@@ -39,9 +39,13 @@ Youtube tutorials I used for help:
 
 * Website I used to help conenct my UI with my keyboard: plapi. (2020). Control UI button through keyboard?. [Online]. Unity Discussions. Last Updated: Jan 2020. Available at: https://discussions.unity.com/t/control-ui-button-through-keyboard/134530/3
 
+* Website I used to teach me how to add new text fonts to Unity: Khor Kok Tong. (2023). How to import and use fonts in your Text UI elements in Unity. [Online]. Terresquall Blog. Last Updated: 15 Oct 2023. Available at: https://blog.terresquall.com/2023/10/how-to-import-and-use-fonts-in-your-text-ui-elements-in-unity/ [Accessed 24 December 2026].
 
 
-Links to images I found online to use in my UI design:
+
+
+
+Links to images and font I found online to use in my UI design:
 * Treat link: u/Chaos-Queen_Mari. (2025). Give me yokai to make Halloween forms for!. [Online]. Reddit. Last Updated: October 5th 2025. Available at: https://www.reddit.com/r/NewYoKaiWatch/comments/1nyd0dk/give_me_yokai_to_make_halloween_forms_for/ 
 
 * Herb link: Flaticon. Natural Herbs free animated icon. [Online]. Flaticon. Available at: https://www.flaticon.com/free-animated-icon/natural-herbs_16441437
@@ -53,3 +57,5 @@ Links to images I found online to use in my UI design:
 * Potion link: Flaticon. Potion free animated icon. [Online]. Flaticon. Available at: https://www.flaticon.com/free-animated-icon/potion_19028475
 
 * Link to keyboard keys on buttons: GavMakesGames. Game UI Wireframe Kit (Community). [Online]. Figma. Available at: https://www.figma.com/design/hv4HlDhSMQEOgOFq0vjJW1/Game-UI-Wireframe-Kit--Community-?node-id=0-1&p=
+
+* Website I used to download new font for my UI: Omnibus-Type. Grenze Gotisch. [Online]. Google Fonts. Available at: https://fonts.google.com/specimen/Grenze+Gotisch?preview.script=Latn [Accessed 24 December 2026].
