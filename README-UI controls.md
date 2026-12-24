@@ -59,3 +59,5 @@ Links to images and font I found online to use in my UI design:
 * Link to keyboard keys on buttons: GavMakesGames. Game UI Wireframe Kit (Community). [Online]. Figma. Available at: https://www.figma.com/design/hv4HlDhSMQEOgOFq0vjJW1/Game-UI-Wireframe-Kit--Community-?node-id=0-1&p=
 
 * Website I used to download new font for my UI: Omnibus-Type. Grenze Gotisch. [Online]. Google Fonts. Available at: https://fonts.google.com/specimen/Grenze+Gotisch?preview.script=Latn [Accessed 24 December 2026].
+
+* sword link: Flaticon. Sword free icon. [Online]. Flaticon. Available at: https://www.flaticon.com/free-icon/sword_4209640 [Accessed 24 December 2026].
