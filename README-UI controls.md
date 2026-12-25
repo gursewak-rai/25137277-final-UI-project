@@ -4,7 +4,7 @@ The purpose of this document is to help explain how my UI works and how to use i
 
 ## Description
 
-An in-depth paragraph about your project and overview of use.
+My game UI project revolves around a scenario I have made.
 
 
 # Dependencies
