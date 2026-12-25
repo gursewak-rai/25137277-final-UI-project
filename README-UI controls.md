@@ -60,4 +60,8 @@ Links to images and font I found online to use in my UI design:
 
 * Website I used to download new font for my UI: Omnibus-Type. Grenze Gotisch. [Online]. Google Fonts. Available at: https://fonts.google.com/specimen/Grenze+Gotisch?preview.script=Latn [Accessed 24 December 2026].
 
-* sword link: Flaticon. Sword free icon. [Online]. Flaticon. Available at: https://www.flaticon.com/free-icon/sword_4209640 [Accessed 24 December 2026].
+* Sword link: Flaticon. Sword free icon. [Online]. Flaticon. Available at: https://www.flaticon.com/free-icon/sword_4209640 [Accessed 24 December 2026].
+
+* Axe link: Flaticon. Axe free icon. [Online]. Flaticon. Available at: https://www.flaticon.com/free-icon/axe_8520110 [Accessed 24 December 2026].
+
+* Poison link: Flaticon. Potion free icon. [Online]. Flaticon. Available at: https://www.flaticon.com/free-icon/potion_11280481 [Accessed 24 December 2026].
