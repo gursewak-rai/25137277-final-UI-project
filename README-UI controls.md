@@ -4,11 +4,11 @@ The purpose of this document is to help explain how my UI works and how to use i
 
 ## Description
 
-My game UI project revolves around a scenario I have made. That scenario was the player checking their inventory after collecting a bunch of new items and checking each of them to see if they are useful to them or not. The setting of my scenario is an open world, RPG fantasy game.
+My game UI project revolves around a scenario I have made. That scenario was the player checking their inventory after collecting a bunch of new items and checking each of them to see if they are useful to them or not. The setting of my scenario is an open world, RPG fantasy game. I started to plan my UI by finding three different invenotry UIs from three different games before I did three sketch variations of my desired inventory. After making a few Figma prototypes of my UI, I begun to make it in unity 3D in which I was successful in making a simple inventory UI.
 
 
 # Dependencies
-
+UI designed for a microsoft computer.
 Unity must be installed onto your computer or laptop.
 
 ### Installing
