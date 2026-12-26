@@ -4,7 +4,7 @@ The purpose of this document is to help explain how my UI works and how to use i
 
 ## Description
 
-My game UI project revolves around a scenario I have made.
+My game UI project revolves around a scenario I have made. That scenario was the player checking their inventory after collecting a bunch of new items and checking each of them to see if they are useful to them or not. The setting of my scenario is an open world, RPG fantasy game.
 
 
 # Dependencies
