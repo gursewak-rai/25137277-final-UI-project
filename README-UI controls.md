@@ -41,6 +41,8 @@ tutorials I used for help:
 
 * Website I used to teach me how to add new text fonts to Unity: Khor Kok Tong. (2023). How to import and use fonts in your Text UI elements in Unity. [Online]. Terresquall Blog. Last Updated: 15 Oct 2023. Available at: https://blog.terresquall.com/2023/10/how-to-import-and-use-fonts-in-your-text-ui-elements-in-unity/ [Accessed 24 December 2026].
 
+* Tutorial video to help me build my game without the camera and panels moving: DevForge Unity. (2026). Unity UI Cut Off or Tiny on Other Screens? Canvas Scaler, Anchors & Safe Area Fixed. [Online]. YouTube. Last Updated: 28 Oct 2026. Available at: https://www.youtube.com/watch?v=cSjupX3C4P8 [Accessed 26 December 2026].
+
 
 
 
