@@ -1,33 +1,27 @@
 # Final UI project
-
 The purpose of this document is to help explain how my UI works and how to use it.
 
 ## Description
-
-My game UI project revolves around a scenario I have made. That scenario was the player checking their inventory after collecting a bunch of new items and checking each of them to see if they are useful to them or not. The setting of my scenario is an open world, RPG fantasy game. I started to plan my UI by finding three different invenotry UIs from three different games before I did three sketch variations of my desired inventory. After making a few Figma prototypes of my UI, I begun to make it in unity 3D in which I was successful in making a simple inventory UI.
+My game UI project revolves around a scenario I have made. That scenario was the player checking their inventory after collecting a bunch of new items and checking each of them to see if they are useful to them or not. The setting of my scenario is an open world, RPG fantasy game. I started to plan my UI by finding three different invenotry UIs from three different games before I did three sketch variations of my desired inventory. After making a few Figma prototypes of my UI, I begun to make it in unity 3D with the help of several different resources. While the UI is playable and simple to follow, there are two small issues with it that may make the player's choices feel like thye don't matter. Over the course of this project, I have learnt how to plan out and design an inventory system for a game, the different characteristics a UI must follow for it to be considered useful, how to create a working UI within unity, how buttons in unity work, how to connect the keyboard to a UI and that having multiple people test my UI helps point out any flaws that I had never thought about, characteristics of my UI that work and an overall good number of suggestions which I have used and implemented onto my UI after receiving their feedback.
 
 
 # Dependencies
-UI designed for a microsoft computer.
+My UI is designed for a microsoft computer.
 Unity must be installed onto your computer or laptop.
 
 ### Installing
-
-download and unzip file from moodle.
-open unity game inside file with unity.
+1) download and unzip file from moodle.
+2) open unity game inside file with unity.
 
 ### Executing program
-
 Use mouse to navigate inventory.
 click on items to see how you can use them.
 
 ### Help
-Any advise for common problems or issues.
-
-command to run if program contains helper info
+The axe and sword weapon objects can bring the potion back to the inventory if you drop them.
+The axe, sword and stick objects can all be equipped, but if you drop one of them and equip another one, the weapon dropped spawns back in the UI. The error is caused by my attempts to try and make the player be able to switch weapons everytime you equip a different one as before, equipping another weapon item would just mean that the item you have already equipped is then lost for good. (eg. if you drop the stick and have already equipped the sword before equipping the axe, the axe is in the equipped item panel while the stick and sword both get sent back to the UI despite the stick being dropped.)
 
 ### Acknowledgments
-
 tutorials I used for help:
 * Tutorial for button states: Rehope Games. (2023). Make Your MAIN MENU Quickly! | Unity UI Tutorial For Beginners. [Online]. YouTube. Last Updated: 8 May 2023. Available at: https://www.youtube.com/watch?v=DX7HyN7oJjE
   
